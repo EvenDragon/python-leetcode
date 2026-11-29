@@ -13,3 +13,5 @@ class Solution:
                 start+=1
             else:
                 end -=1
+
+# Сложность: O(n * log n) по времени, O(n * log n) по памяти

@@ -8,3 +8,5 @@ class Solution:
                 x[j] += ans[-1][j - 1]
             ans.append(x)
         return ans
+
+# Сложность: O(n²) по времени, O(n²) по памяти

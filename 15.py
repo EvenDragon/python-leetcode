@@ -27,3 +27,5 @@ class Solution:
                     k -= 1
         return ans
 # I Hate this task
+
+# Сложность: O(n²) по времени, O(n²) по памяти

@@ -12,3 +12,5 @@ class Solution:
                 window[nums[i-k]] -=1
                 els-=1
         return False
+
+# Сложность: O(n) по времени, O(n) по памяти

@@ -7,3 +7,5 @@ class Solution:
         for i,item in enumerate(s,0):
             if counter[item]==1: return i
         return -1
+
+# Сложность: O(n) по времени, O(1) по памяти

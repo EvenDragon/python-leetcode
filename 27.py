@@ -16,3 +16,5 @@ class Solution:
                     start += 1
                     end -= 1
         return ans
+
+# Сложность: O(n) по времени, O(1) по памяти

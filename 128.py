@@ -9,3 +9,5 @@ class Solution:
                 j+=1
             ans = max(ans, j-i)
         return ans
+
+# Сложность: O(n) по времени, O(n) по памяти

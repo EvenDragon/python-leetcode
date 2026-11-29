@@ -6,3 +6,5 @@ class Solution:
                 nums[i] = nums[j+1]
                 i += 1
         return i
+
+# Сложность: O(n) по времени, O(1) по памяти

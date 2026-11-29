@@ -10,3 +10,5 @@ class Solution:
             print(letters1)
             print(letters2)
             return letters1==letters2
+
+# Сложность: O(n) по времени, O(log n) по памяти

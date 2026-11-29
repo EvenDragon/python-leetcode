@@ -9,3 +9,5 @@ class Solution:
             ans+= d.get(summ-k,0)
             d[summ] = d.get(summ,0)+1
         return(ans)
+
+# Сложность: O(n) по времени, O(n) по памяти

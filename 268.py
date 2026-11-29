@@ -6,3 +6,5 @@ class Solution:
         for i in range(len(nums)+1):
             s ^= i
         return s
+
+# Сложность: O(n) по времени, O(1) по памяти

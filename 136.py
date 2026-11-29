@@ -5,3 +5,5 @@ class Solution:
             s ^= i
         return s
 #funny one xD
+
+# Сложность: O(n) по времени, O(1) по памяти

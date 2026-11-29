@@ -9,3 +9,5 @@ class Solution:
         for i in c1.items():
             ans += [i[0]] * min(c1[i[0]], c2[i[0]])
         return ans
+
+# Сложность: O(n + m) по времени, O(n + m) по памяти

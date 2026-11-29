@@ -9,3 +9,5 @@ class Solution:
             if next in s:
                 return False
             s.add(next)
+
+# Сложность: O(log n) по времени, O(log n) по памяти
